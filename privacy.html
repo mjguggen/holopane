@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Holopane — Privacy Policy</title>
+  <style>
+    :root {
+      --bg: #000000;
+      --card: #0e1015;
+      --border: rgba(255, 255, 255, 0.12);
+      --text: #f5f5f7;
+      --muted: #a1a1a6;
+      --accent: #e5d5b7;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Helvetica Neue", sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+      -webkit-font-smoothing: antialiased;
+    }
+    main {
+      max-width: 720px;
+      margin: 0 auto;
+      padding: 56px 24px 80px;
+    }
+    h1 {
+      font-size: 2.2rem;
+      letter-spacing: -0.03em;
+      margin: 0 0 8px;
+    }
+    .updated {
+      color: var(--muted);
+      font-size: 0.92rem;
+      margin-bottom: 32px;
+    }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 24px 26px;
+      margin-bottom: 20px;
+    }
+    h2 {
+      font-size: 1.15rem;
+      margin: 0 0 10px;
+      color: var(--accent);
+      letter-spacing: -0.01em;
+    }
+    p, li {
+      color: #d2d2d7;
+      margin: 0 0 12px;
+      font-size: 0.98rem;
+    }
+    p:last-child, ul:last-child { margin-bottom: 0; }
+    ul { padding-left: 20px; margin: 0 0 12px; }
+    a { color: var(--accent); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    footer {
+      margin-top: 36px;
+      color: var(--muted);
+      font-size: 0.88rem;
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Holopane Privacy Policy</h1>
+    <div class="updated">Effective Date: December 24, 2026</div>
+
+    <div class="card">
+      <h2>The Short Version</h2>
+      <p>
+        Holopane processes everything <strong>100% on your iPhone</strong>. We do not collect, store,
+        transmit, sell, or share any personal data, photographs, camera frames, or face data.
+      </p>
+    </div>
+
+    <div class="card">
+      <h2>Front Camera &amp; TrueDepth / Face Data Disclosure</h2>
+      <p>
+        Holopane uses your iPhone's front-facing camera and TrueDepth APIs (ARKit / Vision) solely
+        to estimate the real-time 3D position of your head relative to the screen. This position drives
+        the live off-axis holographic window parallax perspective as you move your phone or head.
+      </p>
+      <ul>
+        <li><strong>What data is collected:</strong> Only transient real-time head position coordinates (X, Y, Z) derived in memory while viewing your gallery or a holographic photograph.</li>
+        <li><strong>How it is used:</strong> Exclusively to update the 3D camera viewpoint in real time on screen. Holopane does not perform facial recognition, identity verification, emotion analysis, or biometric profiling.</li>
+        <li><strong>Storage &amp; retention:</strong> Camera frames and face/head tracking data are never written to disk, never persisted across sessions, and are discarded immediately after each rendered frame.</li>
+        <li><strong>Third-party sharing:</strong> None. Face and camera data never leave your device and are never shared with any third party.</li>
+      </ul>
+    </div>
+
+    <div class="card">
+      <h2>Photos &amp; On-Device Storage</h2>
+      <p>
+        When you choose a photograph from your Photo Library, Holopane runs its 3D depth reconstruction
+        and border expansion models locally on your iPhone's Neural Engine and GPU. Generated 3D scenes
+        are stored privately inside the app's local sandbox on your device and can be deleted at any time
+        from the Holopane gallery or by uninstalling the app.
+      </p>
+    </div>
+
+    <div class="card">
+      <h2>Analytics, Tracking &amp; Network Access</h2>
+      <p>
+        Holopane contains no third-party analytics SDKs, advertising frameworks, crash trackers, or
+        user accounts. The app makes zero network requests and works completely offline.
+      </p>
+    </div>
+
+    <div class="card">
+      <h2>Support &amp; Contact</h2>
+      <p>
+        Questions about privacy or Holopane? Reach out at
+        <a href="mailto:mjguggen@gmail.com">mjguggen@gmail.com</a>.
+      </p>
+    </div>
+
+    <footer>
+      &copy; 2026 Michael Guggenbuehl &middot; <a href="./index.html">Support</a>
+    </footer>
+  </main>
+</body>
+</html>
